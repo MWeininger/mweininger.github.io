@@ -5,6 +5,9 @@ title: "News"
 
 [comment]: # (AI-FM workshops: 21.10.-23.10.24; 04.-07.03.25; 09.-11.07.25)
 
+- December'26: Two papers accepted at AAAI'27
+	* Konstantin Kueffner, Tobias Meggendorfer, Maximilian Weininger, Patrick Wienhöft: Confidence Sequences for Online Statistical Model Checking of Markov Decision Processes [(preprint)](https://arxiv.org/abs/2606.25797)
+	* Tabea Frisch, Nils Jansen, Krishnendu Chatterjee, Maximilian Weininger: An Axiomatic Characterization of Risk in Markov Decision Processes [(preprint)](https://arxiv.org/abs/2612.15085)
 - November'26: The ERC Proof of Concept Grant Pro-DEUCE which I co-wrote [was accepted](https://www.linkedin.com/feed/update/urn:li:activity:7523744198181920769/)
 - November'26: Started as Project Engineer at [BERNARD Technologies](https://www.bernard-gruppe.com/en/tec/) in Munich
 - October'26: Organized [ROCKS'26](https://www.modestchecker.net/rocks2026/)
